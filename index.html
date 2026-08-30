@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASADAM PHARMACY | Promoting Healthier Lives Now | Medie Accra</title>
+  <meta name="description" content="ASADAM PHARMACY at Satellite Junction, off Medie-Accra Highway. Retails of pharmaceutical products, prescription dispensing, patient counseling, and health screenings.">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandNavy: '#0A2540',
+            brandBlue: '#003B73',
+            brandLightBlue: '#0284C7',
+            brandYellow: '#F59E0B',
+            brandYellowHover: '#D97706',
+            brandDark: '#0F172A',
+            brandBg: '#F8FAFC'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome CDN for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom Styles CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-white text-slate-900 selection:bg-amber-400 selection:text-slate-900">
+
+  <!-- TOP ANNOUNCEMENT / CONTACT BAR -->
+  <div class="bg-brandNavy text-slate-200 text-xs sm:text-sm py-2 px-4 border-b border-blue-900/50">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center space-x-4">
+        <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-amber-400"></i> Satellite Junction, off Medie Accra Highway</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 border-l border-slate-700 pl-4"><i class="fa-solid fa-clock text-amber-400"></i> Mon - Sat: 7:00 AM - 9:30 PM | Sun: 12:00 PM - 8:00 PM</span>
+      </div>
+      <div class="flex items-center space-x-4 font-semibold">
+        <a href="tel:+233556608282" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
+          <i class="fa-solid fa-phone text-amber-400"></i> +(233) 556608282
+        </a>
+        <a href="https://wa.me/233556608282" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white px-2.5 py-0.5 rounded-full text-xs transition-colors flex items-center gap-1">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <header id="main-navbar" class="sticky top-0 z-40 bg-white transition-all duration-300 border-b border-slate-100 py-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      
+      <!-- LOGO & BRAND NAME -->
+      <a href="#home" class="flex items-center space-x-3 group">
+        <img src="IMG-20260828-WA0003.jpg" alt="ASADAM PHARMACY Logo" class="h-12 w-auto object-contain rounded shadow-sm group-hover:scale-105 transition-transform duration-300">
+        <div class="flex flex-col">
+          <span class="text-xl sm:text-2xl font-extrabold font-heading tracking-tight text-brandNavy leading-tight">ASADAM<span class="text-amber-500">.</span></span>
+          <span class="text-[10px] sm:text-xs font-semibold tracking-wider text-slate-500 uppercase">Pharmacy & Health Services</span>
+        </div>
+      </a>
+
+      <!-- DESKTOP NAVIGATION LINKS -->
+      <nav class="hidden lg:flex items-center space-x-7 font-medium text-slate-700 text-sm">
+        <a href="#home" class="desktop-nav-link hover:text-brandBlue transition-colors py-1">Home</a>
+        <a href="#about" class="desktop-nav-link hover:text-brandBlue transition-colors py-1">About</a>
+        <a href="#services" class="desktop-nav-link hover:text-brandBlue transition-colors py-1">Services</a>
+        <a href="#why-us" class="desktop-nav-link hover:text-brandBlue transition-colors py-1">Why Choose Us</a>
+        <a href="#process" class="desktop-nav-link hover:text-brandBlue transition-colors py-1">Process</a>
+        <a href="#projects" class="desktop-nav-link hover:text-brandBlue transition-colors py-1">Projects</a>
+        <a href="#testimonials" class="desktop-nav-link hover:text-brandBlue transition-colors py-1">Testimonials</a>
+        <a href="#contact" class="desktop-nav-link hover:text-brandBlue transition-colors py-1">Contact</a>
+      </nav>
+
+      <!-- GET STARTED CTA BUTTON -->
+      <div class="hidden sm:flex items-center space-x-3">
+        <a href="#contact" class="btn-yellow px-5 py-2.5 rounded-full text-sm font-bold flex items-center gap-2">
+          <span>Get Started</span>
+          <i class="fa-solid fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+      <!-- MOBILE HAMBURGER BUTTON -->
+      <button id="mobile-menu-btn" class="lg:hidden text-slate-800 hover:text-brandBlue focus:outline-none p-2 rounded-lg hover:bg-slate-100" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars text-2xl"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER & BACKDROP -->
+  <div id="mobile-menu-backdrop" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden opacity-0 pointer-events-none transition-opacity duration-300"></div>
+  <div id="mobile-menu-drawer" class="fixed top-0 right-0 w-4/5 max-w-sm h-full bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col justify-between p-6">
+    <div>
+      <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-6">
+        <div class="flex items-center space-x-2">
+          <img src="IMG-20260828-WA0003.jpg" alt="Logo" class="h-9 w-auto">
+          <span class="font-extrabold text-brandNavy text-lg">ASADAM</span>
+        </div>
+        <button id="mobile-menu-close" class="text-slate-500 hover:text-red-500 p-2 rounded-full hover:bg-slate-100" aria-label="Close Menu">
+          <i class="fa-solid fa-xmark text-xl"></i>
+        </button>
+      </div>
+      <nav class="flex flex-col space-y-4 text-base font-semibold text-slate-700">
+        <a href="#home" class="mobile-nav-link hover:text-brandBlue transition-colors py-2 border-b border-slate-50">Home</a>
+        <a href="#about" class="mobile-nav-link hover:text-brandBlue transition-colors py-2 border-b border-slate-50">About</a>
+        <a href="#services" class="mobile-nav-link hover:text-brandBlue transition-colors py-2 border-b border-slate-50">Services</a>
+        <a href="#why-us" class="mobile-nav-link hover:text-brandBlue transition-colors py-2 border-b border-slate-50">Why Choose Us</a>
+        <a href="#process" class="mobile-nav-link hover:text-brandBlue transition-colors py-2 border-b border-slate-50">Process</a>
+        <a href="#projects" class="mobile-nav-link hover:text-brandBlue transition-colors py-2 border-b border-slate-50">Projects</a>
+        <a href="#testimonials" class="mobile-nav-link hover:text-brandBlue transition-colors py-2 border-b border-slate-50">Testimonials</a>
+        <a href="#contact" class="mobile-nav-link hover:text-brandBlue transition-colors py-2">Contact</a>
+      </nav>
+    </div>
+    <div class="pt-6 border-t border-slate-100 space-y-3">
+      <a href="#contact" class="mobile-nav-link btn-yellow w-full py-3 rounded-xl text-center font-bold block shadow-md">
+        Get Started Today
+      </a>
+      <a href="tel:+233556608282" class="btn-navy w-full py-3 rounded-xl text-center font-bold block">
+        <i class="fa-solid fa-phone text-amber-400 mr-2"></i> Call +(233) 556608282
+      </a>
+    </div>
+  </div>
+
+  <!-- SECTION 2: HERO SECTION -->
+  <section id="home" class="relative bg-gradient-to-br from-slate-900 via-brandNavy to-slate-900 text-white overflow-hidden py-16 lg:py-24">
+    <!-- Decorative background elements -->
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:24px_24px]"></div>
+    <div class="absolute -top-32 -right-32 w-96 h-96 bg-amber-500/20 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-32 -left-32 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- HERO TEXT CONTENT -->
+        <div class="lg:col-span-7 space-y-6 reveal-on-scroll">
+          <div class="inline-flex items-center gap-2 bg-blue-900/60 border border-amber-400/40 text-amber-300 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold backdrop-blur-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>Satellite Junction's Premier Healthcare Partner</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading tracking-tight leading-tight sm:leading-tight lg:leading-tight">
+            Promoting Healthier Lives Now with <span class="text-amber-400 underline decoration-amber-400/40 decoration-wavy decoration-2">Excellence & Compassion</span>
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Welcome to <strong class="text-white font-semibold">ASADAM PHARMACY</strong>, located at Satellite Junction, off the Medie-Accra highway. We provide certified pharmaceuticals, expert medical consultations, health screenings, and patient-centered counseling tailored to your well-being.
+          </p>
+
+          <!-- HERO BUTTONS -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="#services" class="btn-yellow px-8 py-4 rounded-xl text-center text-base font-bold flex items-center justify-center gap-3">
+              <span>Explore Our Services</span>
+              <i class="fa-solid fa-briefcase-medical"></i>
+            </a>
+            <a href="#contact" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-8 py-4 rounded-xl text-center text-base font-semibold backdrop-blur-md transition-all flex items-center justify-center gap-3">
+              <span>Get Started</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+
+          <!-- HERO TRUST BADGES -->
+          <div class="pt-6 border-t border-slate-700/60 grid grid-cols-3 gap-4 text-center sm:text-left">
+            <div>
+              <p class="text-xl sm:text-2xl font-extrabold text-amber-400 font-heading">100%</p>
+              <p class="text-xs text-slate-400">Genuine Medicines</p>
+            </div>
+            <div>
+              <p class="text-xl sm:text-2xl font-extrabold text-amber-400 font-heading">Licensed</p>
+              <p class="text-xs text-slate-400">Expert Pharmacists</p>
+            </div>
+            <div>
+              <p class="text-xl sm:text-2xl font-extrabold text-amber-400 font-heading">Express</p>
+              <p class="text-xs text-slate-400">Refills & Care</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- HERO VISUAL / IMAGE COMPOSITION -->
+        <div class="lg:col-span-5 relative reveal-on-scroll">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Main Hero Image Frame -->
+            <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white/10 group">
+              <img src="IMG-20260828-WA0005.jpg" alt="ASADAM PHARMACY Store Interior" class="w-full h-80 sm:h-96 object-cover transform group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+              
+              <div class="absolute bottom-4 left-4 right-4 bg-slate-900/80 backdrop-blur-md p-4 rounded-xl border border-white/10 text-white">
+                <div class="flex items-center gap-3">
+                  <div class="bg-amber-500 p-2.5 rounded-lg text-slate-900">
+                    <i class="fa-solid fa-prescription-bottle-medical text-xl"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-sm font-heading">Modern & Hygenic Facility</h4>
+                    <p class="text-xs text-slate-300">Equipped with consultation rooms & prescription storage.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Pharmacist Badge Overlay -->
+            <div class="absolute -top-6 -left-6 bg-white text-slate-900 p-4 rounded-xl shadow-xl border border-slate-100 hidden sm:flex items-center gap-3 animate-float max-w-xs">
+              <img src="IMG-20260828-WA0002.jpg" alt="Pharmacists" class="w-12 h-12 rounded-full object-cover border-2 border-brandNavy">
+              <div>
+                <p class="text-xs font-bold text-brandNavy">Experienced Staff</p>
+                <p class="text-[11px] text-slate-500">Ready to assist your family</p>
+              </div>
+            </div>
+
+            <!-- Floating Location Pill -->
+            <div class="absolute -bottom-6 -right-6 bg-brandNavy text-white p-3.5 rounded-xl shadow-xl border border-blue-500/30 hidden sm:flex items-center gap-3 animate-float-delayed">
+              <i class="fa-solid fa-map-pin text-amber-400 text-lg"></i>
+              <div class="text-xs">
+                <p class="font-bold text-amber-400">Satellite Junction</p>
+                <p class="text-slate-300">Medie Accra Highway</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: ABOUT US SECTION -->
+  <section id="about" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- ABOUT IMAGES GALLERY -->
+        <div class="lg:col-span-5 relative reveal-on-scroll">
+          <div class="relative">
+            <img src="IMG-20260828-WA0004.jpg" alt="ASADAM PHARMACY Pharmacists" class="rounded-2xl shadow-xl w-full object-cover h-80 sm:h-96 border-4 border-white">
+            <div class="absolute -bottom-8 -right-4 w-2/3 rounded-xl overflow-hidden shadow-2xl border-4 border-white hidden sm:block">
+              <img src="IMG-20260828-WA0002.jpg" alt="Friendly Healthcare Team" class="w-full h-44 object-cover">
+            </div>
+            <div class="absolute -top-4 -left-4 bg-brandNavy text-white p-4 rounded-xl shadow-lg font-heading">
+              <p class="text-3xl font-extrabold text-amber-400">100%</p>
+              <p class="text-xs text-slate-300">Authentic Certified</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABOUT TEXT & CORE VALUES -->
+        <div class="lg:col-span-7 space-y-6 reveal-on-scroll">
+          <div class="inline-flex items-center gap-2 bg-blue-100 text-brandBlue px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+            <i class="fa-solid fa-hospital-user text-amber-500"></i> About ASADAM PHARMACY
+          </div>
+          
+          <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-brandNavy leading-tight">
+            Dedicated to Retail Pharmaceutical Excellence & Community Wellness
+          </h2>
+
+          <p class="text-slate-600 leading-relaxed text-base">
+            Strategically located at <strong class="text-slate-800">Satellite Junction off the Medie-Accra highway</strong>, ASADAM PHARMACY was founded to bridge the gap between quality pharmaceutical care and community accessibility. We pride ourselves on delivering trusted over-the-counter and prescription medicines alongside personalized health counseling.
+          </p>
+
+          <!-- CORE PRINCIPLES & VALUES GRID -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            
+            <div class="bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm hover:border-amber-400 transition-colors">
+              <div class="flex items-center space-x-3 mb-2">
+                <div class="w-8 h-8 rounded-lg bg-amber-100 text-amber-600 flex items-center justify-center font-bold">
+                  <i class="fa-solid fa-award"></i>
+                </div>
+                <h4 class="font-bold text-brandNavy font-heading text-base">Excellence</h4>
+              </div>
+              <p class="text-xs text-slate-500">Adhering to strict clinical dispensing standards and drug quality verification.</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm hover:border-amber-400 transition-colors">
+              <div class="flex items-center space-x-3 mb-2">
+                <div class="w-8 h-8 rounded-lg bg-blue-100 text-brandBlue flex items-center justify-center font-bold">
+                  <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h4 class="font-bold text-brandNavy font-heading text-base">Reliability</h4>
+              </div>
+              <p class="text-xs text-slate-500">Consistent stock of essential medications and dependable patient care support.</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm hover:border-amber-400 transition-colors">
+              <div class="flex items-center space-x-3 mb-2">
+                <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold">
+                  <i class="fa-solid fa-user-gear"></i>
+                </div>
+                <h4 class="font-bold text-brandNavy font-heading text-base">Superior Service</h4>
+              </div>
+              <p class="text-xs text-slate-500">Fast, respectful, and attentive service for walk-ins, inquiries, and deliveries.</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm hover:border-amber-400 transition-colors">
+              <div class="flex items-center space-x-3 mb-2">
+                <div class="w-8 h-8 rounded-lg bg-rose-100 text-rose-600 flex items-center justify-center font-bold">
+                  <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                <h4 class="font-bold text-brandNavy font-heading text-base">Compassion</h4>
+              </div>
+              <p class="text-xs text-slate-500">Empathetic listening and genuine concern for every patient's unique health journey.</p>
+            </div>
+
+          </div>
+
+          <!-- STATISTICS COUNTER DISPLAY -->
+          <div class="bg-brandNavy text-white rounded-2xl p-6 grid grid-cols-2 sm:grid-cols-4 gap-6 text-center mt-6">
+            <div>
+              <p class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-heading counter-val" data-target="15000" data-suffix="+">0</p>
+              <p class="text-xs text-slate-300 mt-1">Patients Served</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-heading counter-val" data-target="100" data-suffix="%">0</p>
+              <p class="text-xs text-slate-300 mt-1">Genuine Meds</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-heading counter-val" data-target="10" data-suffix="+">0</p>
+              <p class="text-xs text-slate-300 mt-1">Health Staff</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-heading counter-val" data-target="15" data-suffix="+">0</p>
+              <p class="text-xs text-slate-300 mt-1">Years Experience</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 4: SERVICES SECTION (6 ATTRACTIVE CARDS) -->
+  <section id="services" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+        <div class="inline-flex items-center gap-2 bg-amber-100 text-amber-800 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
+          <i class="fa-solid fa-kit-medical text-amber-600"></i> What We Offer
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-brandNavy">
+          Comprehensive Pharmaceutical & Healthcare Services
+        </h2>
+        <p class="text-slate-600 text-base mt-3">
+          From precise prescription fulfillment to diagnostic screenings, ASADAM PHARMACY provides tailored services for individual and family healthcare.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- CARD 1 -->
+        <div class="glass-card p-8 rounded-2xl border border-slate-200/80 hover-lift relative overflow-hidden group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brandBlue flex items-center justify-center text-2xl mb-6 group-hover:bg-brandNavy group-hover:text-amber-400 transition-colors">
+            <i class="fa-solid fa-file-prescription"></i>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-brandNavy mb-3">Prescription Dispensing</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Accurate, double-checked prescription filling with professional advice on dosage schedules, storage, and potential drug interactions.
+          </p>
+          <a href="#contact" class="text-xs font-bold text-brandBlue hover:text-amber-600 flex items-center gap-2">
+            <span>Consult Pharmacist</span> <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </a>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="glass-card p-8 rounded-2xl border border-slate-200/80 hover-lift relative overflow-hidden group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brandNavy group-hover:text-amber-400 transition-colors">
+            <i class="fa-solid fa-pills"></i>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-brandNavy mb-3">OTC Medications & Care</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Extensive inventory of high-grade over-the-counter pharmaceuticals, fever care, digestive aids, vitamins, and skincare products.
+          </p>
+          <a href="#contact" class="text-xs font-bold text-brandBlue hover:text-amber-600 flex items-center gap-2">
+            <span>Browse Products</span> <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </a>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="glass-card p-8 rounded-2xl border border-slate-200/80 hover-lift relative overflow-hidden group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brandNavy group-hover:text-amber-400 transition-colors">
+            <i class="fa-solid fa-comments text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-brandNavy mb-3">Patient Counseling</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Private, compassionate one-on-one consultation in our dedicated room to discuss treatment goals, side-effects, and wellness strategies.
+          </p>
+          <a href="#contact" class="text-xs font-bold text-brandBlue hover:text-amber-600 flex items-center gap-2">
+            <span>Book Consultation</span> <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </a>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="glass-card p-8 rounded-2xl border border-slate-200/80 hover-lift relative overflow-hidden group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-purple-50 text-purple-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brandNavy group-hover:text-amber-400 transition-colors">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-brandNavy mb-3">Health Screenings</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            On-site diagnostic checks including Blood Pressure measurement, Blood Glucose testing, Body Mass Index (BMI) assessment, and pulse checks.
+          </p>
+          <a href="#contact" class="text-xs font-bold text-brandBlue hover:text-amber-600 flex items-center gap-2">
+            <span>Get Screened Today</span> <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </a>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="glass-card p-8 rounded-2xl border border-slate-200/80 hover-lift relative overflow-hidden group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brandNavy group-hover:text-amber-400 transition-colors">
+            <i class="fa-solid fa-user-nurse"></i>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-brandNavy mb-3">Chronic Disease Care</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Structured medication therapy management for diabetes, hypertension, asthma, and hypercholesterolemia with refill scheduling.
+          </p>
+          <a href="#contact" class="text-xs font-bold text-brandBlue hover:text-amber-600 flex items-center gap-2">
+            <span>Join Care Program</span> <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </a>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="glass-card p-8 rounded-2xl border border-slate-200/80 hover-lift relative overflow-hidden group reveal-on-scroll">
+          <div class="w-14 h-14 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-brandNavy group-hover:text-amber-400 transition-colors">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-brandNavy mb-3">Express Delivery & Supplies</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Prompt delivery of essential medicines, first-aid kits, surgical gloves, and medical equipment across Medie, Accra highway, and surrounding areas.
+          </p>
+          <a href="#contact" class="text-xs font-bold text-brandBlue hover:text-amber-600 flex items-center gap-2">
+            <span>Request Delivery</span> <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 5: WHY CHOOSE US SECTION (5 REASONS) -->
+  <section id="why-us" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+    <div class="absolute -top-24 -left-24 w-80 h-80 bg-blue-600/20 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-24 -right-24 w-80 h-80 bg-amber-500/20 rounded-full blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-5 space-y-6 reveal-on-scroll">
+          <div class="inline-flex items-center gap-2 bg-amber-500/20 border border-amber-400/40 text-amber-300 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+            <i class="fa-solid fa-thumbs-up"></i> Why Choose Asadam
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold font-heading leading-tight">
+            Setting the Benchmark for Reliable Retail Pharmacy
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Your health is our greatest priority. At ASADAM PHARMACY, we combine pharmaceutical expertise with warm Ghanaian hospitality to provide care you can rely on every single day.
+          </p>
+
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 space-y-3 backdrop-blur-md">
+            <div class="flex items-center gap-3">
+              <i class="fa-solid fa-phone-volume text-amber-400 text-xl"></i>
+              <div>
+                <h4 class="font-bold text-sm text-white">Have a Quick Health Question?</h4>
+                <p class="text-xs text-slate-400">Speak directly with our duty pharmacist right now.</p>
+              </div>
+            </div>
+            <a href="tel:+233556608282" class="btn-yellow w-full py-2.5 rounded-lg text-center font-bold text-xs block">
+              Call +(233) 556608282 Now
+            </a>
+          </div>
+        </div>
+
+        <!-- 5 REASONS LIST -->
+        <div class="lg:col-span-7 space-y-4 reveal-on-scroll">
+          
+          <!-- REASON 1 -->
+          <div class="bg-white/5 border border-white/10 p-5 rounded-2xl flex items-start gap-4 hover:border-amber-400/50 transition-colors">
+            <div class="bg-amber-400 text-slate-900 font-extrabold w-9 h-9 rounded-xl flex items-center justify-center shrink-0">1</div>
+            <div>
+              <h4 class="font-bold text-white text-lg font-heading">Licensed & Experienced Pharmacists</h4>
+              <p class="text-slate-300 text-sm mt-1">Our certified team brings deep clinical expertise, ensuring accurate dispensing and safety protocols.</p>
+            </div>
+          </div>
+
+          <!-- REASON 2 -->
+          <div class="bg-white/5 border border-white/10 p-5 rounded-2xl flex items-start gap-4 hover:border-amber-400/50 transition-colors">
+            <div class="bg-amber-400 text-slate-900 font-extrabold w-9 h-9 rounded-xl flex items-center justify-center shrink-0">2</div>
+            <div>
+              <h4 class="font-bold text-white text-lg font-heading">100% Guaranteed Genuine Pharmaceuticals</h4>
+              <p class="text-slate-300 text-sm mt-1">We source directly from accredited global manufacturers and licensed national distributors.</p>
+            </div>
+          </div>
+
+          <!-- REASON 3 -->
+          <div class="bg-white/5 border border-white/10 p-5 rounded-2xl flex items-start gap-4 hover:border-amber-400/50 transition-colors">
+            <div class="bg-amber-400 text-slate-900 font-extrabold w-9 h-9 rounded-xl flex items-center justify-center shrink-0">3</div>
+            <div>
+              <h4 class="font-bold text-white text-lg font-heading">Strategic & Easily Accessible Location</h4>
+              <p class="text-slate-300 text-sm mt-1">Situated conveniently at Satellite Junction off Medie-Accra highway with ample parking and step-free access.</p>
+            </div>
+          </div>
+
+          <!-- REASON 4 -->
+          <div class="bg-white/5 border border-white/10 p-5 rounded-2xl flex items-start gap-4 hover:border-amber-400/50 transition-colors">
+            <div class="bg-amber-400 text-slate-900 font-extrabold w-9 h-9 rounded-xl flex items-center justify-center shrink-0">4</div>
+            <div>
+              <h4 class="font-bold text-white text-lg font-heading">Patient-First Compassionate Care</h4>
+              <p class="text-slate-300 text-sm mt-1">We take time to listen, counsel, and answer all questions regarding your prescription and treatment schedule.</p>
+            </div>
+          </div>
+
+          <!-- REASON 5 -->
+          <div class="bg-white/5 border border-white/10 p-5 rounded-2xl flex items-start gap-4 hover:border-amber-400/50 transition-colors">
+            <div class="bg-amber-400 text-slate-900 font-extrabold w-9 h-9 rounded-xl flex items-center justify-center shrink-0">5</div>
+            <div>
+              <h4 class="font-bold text-white text-lg font-heading">Affordable Pricing & Flexible Consultation</h4>
+              <p class="text-slate-300 text-sm mt-1">Transparent, competitive pricing on all items without hidden markups, plus walk-in consultation availability.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 6: PROCESS SECTION (5 STEPS) -->
+  <section id="process" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+        <div class="inline-flex items-center gap-2 bg-blue-100 text-brandBlue px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
+          <i class="fa-solid fa-list-check text-amber-500"></i> How We Serve You
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-brandNavy">
+          Our Seamless 5-Step Healthcare Process
+        </h2>
+        <p class="text-slate-600 text-base mt-3">
+          From your initial walk-in or contact to medication dispensing and follow-up, our workflow guarantees safety, speed, and precision.
+        </p>
+      </div>
+
+      <div class="relative">
+        <!-- Connecting Line for Large Screens -->
+        <div class="hidden lg:block absolute top-1/2 left-0 right-0 h-1 bg-slate-200 -translate-y-1/2 z-0"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6 relative z-10">
+          
+          <!-- STEP 1 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow text-center relative group reveal-on-scroll">
+            <div class="w-12 h-12 rounded-full bg-brandNavy text-amber-400 font-extrabold flex items-center justify-center mx-auto mb-4 text-lg border-4 border-white shadow">1</div>
+            <h4 class="font-bold text-brandNavy font-heading text-lg mb-2">Consultation</h4>
+            <p class="text-xs text-slate-500 leading-relaxed">Initial patient intake, review of health symptoms, or submission of doctor's prescription.</p>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow text-center relative group reveal-on-scroll">
+            <div class="w-12 h-12 rounded-full bg-brandNavy text-amber-400 font-extrabold flex items-center justify-center mx-auto mb-4 text-lg border-4 border-white shadow">2</div>
+            <h4 class="font-bold text-brandNavy font-heading text-lg mb-2">Prescription Review</h4>
+            <p class="text-xs text-slate-500 leading-relaxed">Pharmacist safety assessment checking dosage appropriateness, allergies, and contraindications.</p>
+          </div>
+
+          <!-- STEP 3 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow text-center relative group reveal-on-scroll">
+            <div class="w-12 h-12 rounded-full bg-brandNavy text-amber-400 font-extrabold flex items-center justify-center mx-auto mb-4 text-lg border-4 border-white shadow">3</div>
+            <h4 class="font-bold text-brandNavy font-heading text-lg mb-2">Quality Dispensing</h4>
+            <p class="text-xs text-slate-500 leading-relaxed">Precision selection, double-verification, and secure labeling in sterile conditions.</p>
+          </div>
+
+          <!-- STEP 4 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow text-center relative group reveal-on-scroll">
+            <div class="w-12 h-12 rounded-full bg-brandNavy text-amber-400 font-extrabold flex items-center justify-center mx-auto mb-4 text-lg border-4 border-white shadow">4</div>
+            <h4 class="font-bold text-brandNavy font-heading text-lg mb-2">Patient Guidance</h4>
+            <p class="text-xs text-slate-500 leading-relaxed">Detailed patient counseling on proper administration timing, diet, and lifestyle precautions.</p>
+          </div>
+
+          <!-- STEP 5 -->
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow text-center relative group reveal-on-scroll">
+            <div class="w-12 h-12 rounded-full bg-brandNavy text-amber-400 font-extrabold flex items-center justify-center mx-auto mb-4 text-lg border-4 border-white shadow">5</div>
+            <h4 class="font-bold text-brandNavy font-heading text-lg mb-2">Follow-Up & Refill</h4>
+            <p class="text-xs text-slate-500 leading-relaxed">Ongoing care coordination, automated refill reminders, and express home delivery options.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 7: PROJECTS & INITIATIVES SECTION -->
+  <section id="projects" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 reveal-on-scroll">
+        <div>
+          <div class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-800 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
+            <i class="fa-solid fa-hand-holding-medical text-emerald-600"></i> Our Impact & Projects
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-brandNavy">
+            Community Health & Healthcare Projects
+          </h2>
+        </div>
+        <p class="text-slate-600 text-sm max-w-md mt-4 md:mt-0">
+          Beyond retail dispensing, ASADAM PHARMACY actively initiates community wellness drives and modern patient support projects across the region.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- PROJECT CARD 1 -->
+        <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover-lift group reveal-on-scroll flex flex-col sm:flex-row">
+          <div class="sm:w-2/5 relative h-52 sm:h-auto overflow-hidden">
+            <img src="IMG-20260828-WA0006.jpg" alt="Health Screening Drive" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 bg-brandNavy text-amber-400 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">Community</div>
+          </div>
+          <div class="sm:w-3/5 p-6 flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-bold font-heading text-brandNavy mb-2">Satellite Junction Community Health Drive</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Monthly free blood pressure and diabetes screening campaign serving over 500 local residents in the Medie-Accra corridor.
+              </p>
+            </div>
+            <div class="flex items-center justify-between border-t border-slate-200/60 pt-3 text-xs text-slate-500">
+              <span><i class="fa-solid fa-users text-amber-500 mr-1"></i> 500+ Beneficiaries</span>
+              <span class="font-semibold text-brandBlue">Active Initiative</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT CARD 2 -->
+        <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover-lift group reveal-on-scroll flex flex-col sm:flex-row">
+          <div class="sm:w-2/5 relative h-52 sm:h-auto overflow-hidden">
+            <img src="IMG-20260828-WA0005.jpg" alt="Digital Refill Portal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 bg-brandNavy text-amber-400 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">Digital Care</div>
+          </div>
+          <div class="sm:w-3/5 p-6 flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-bold font-heading text-brandNavy mb-2">Digital Prescription & Refill Reminder System</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Automated SMS and WhatsApp refill alerts for elderly and chronic care patients, improving medication adherence by 40%.
+              </p>
+            </div>
+            <div class="flex items-center justify-between border-t border-slate-200/60 pt-3 text-xs text-slate-500">
+              <span><i class="fa-solid fa-mobile-screen text-amber-500 mr-1"></i> WhatsApp Sync</span>
+              <span class="font-semibold text-brandBlue">Operational</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT CARD 3 -->
+        <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover-lift group reveal-on-scroll flex flex-col sm:flex-row">
+          <div class="sm:w-2/5 relative h-52 sm:h-auto overflow-hidden">
+            <img src="IMG-20260828-WA0002.jpg" alt="Highway First Aid Station" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 bg-brandNavy text-amber-400 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">Emergency</div>
+          </div>
+          <div class="sm:w-3/5 p-6 flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-bold font-heading text-brandNavy mb-2">Medie-Accra Highway First-Aid Response Point</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Dedicated emergency first-aid desk offering immediate trauma triage and first responder aid for highway commuters.
+              </p>
+            </div>
+            <div class="flex items-center justify-between border-t border-slate-200/60 pt-3 text-xs text-slate-500">
+              <span><i class="fa-solid fa-kit-medical text-amber-500 mr-1"></i> 24/7 Availability</span>
+              <span class="font-semibold text-brandBlue">Community Service</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT CARD 4 -->
+        <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover-lift group reveal-on-scroll flex flex-col sm:flex-row">
+          <div class="sm:w-2/5 relative h-52 sm:h-auto overflow-hidden">
+            <img src="IMG-20260828-WA0004.jpg" alt="Maternal Health Outreach" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 bg-brandNavy text-amber-400 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">Maternal Care</div>
+          </div>
+          <div class="sm:w-3/5 p-6 flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-bold font-heading text-brandNavy mb-2">Maternal & Child Wellness Campaign</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Educational workshops and subsidized prenatal iron, folic acid, and pediatric wellness packages for young mothers.
+              </p>
+            </div>
+            <div class="flex items-center justify-between border-t border-slate-200/60 pt-3 text-xs text-slate-500">
+              <span><i class="fa-solid fa-baby text-amber-500 mr-1"></i> Family Wellness</span>
+              <span class="font-semibold text-brandBlue">Quarterly Program</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 8: TESTIMONIALS SECTION (3 REALSITIC TESTIMONIALS) -->
+  <section id="testimonials" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+        <div class="inline-flex items-center gap-2 bg-amber-100 text-amber-800 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
+          <i class="fa-solid fa-quote-left text-amber-600"></i> Patient Feedback
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-brandNavy">
+          Trusted by Thousands of Patients & Families
+        </h2>
+        <p class="text-slate-600 text-base mt-3">
+          Hear what local residents and healthcare partners say about their experience with ASADAM PHARMACY.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- TESTIMONIAL 1 -->
+        <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover-lift flex flex-col justify-between reveal-on-scroll">
+          <div>
+            <div class="flex items-center space-x-1 text-amber-400 mb-4">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
+              "Asadam Pharmacy is truly a lifesaver at Satellite Junction. The duty pharmacist took over 15 minutes explaining how my mother should take her hypertension medications correctly. That compassion and patience is rare!"
+            </p>
+          </div>
+          <div class="flex items-center space-x-3 border-t border-slate-100 pt-4">
+            <div class="w-10 h-10 rounded-full bg-brandNavy text-amber-400 font-bold flex items-center justify-center font-heading">
+              KM
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-brandNavy">Mr. Kwabena Mensah</h4>
+              <p class="text-xs text-slate-500">Medie Resident</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TESTIMONIAL 2 -->
+        <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover-lift flex flex-col justify-between reveal-on-scroll">
+          <div>
+            <div class="flex items-center space-x-1 text-amber-400 mb-4">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
+              "I always get my children's multivitamins and skin ointments from Asadam. Their products are 100% authentic, the prices are fair, and the location right on the Medie-Accra highway is extremely convenient for my daily commute."
+            </p>
+          </div>
+          <div class="flex items-center space-x-3 border-t border-slate-100 pt-4">
+            <div class="w-10 h-10 rounded-full bg-amber-500 text-slate-900 font-bold flex items-center justify-center font-heading">
+              AS
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-brandNavy">Mrs. Akosua Serwaa</h4>
+              <p class="text-xs text-slate-500">Business Owner, Satellite Junction</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TESTIMONIAL 3 -->
+        <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover-lift flex flex-col justify-between reveal-on-scroll">
+          <div>
+            <div class="flex items-center space-x-1 text-amber-400 mb-4">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
+              "As a medical practitioner in Accra, I frequently refer patients living along the Nsawam-Medie corridor to Asadam Pharmacy. Their commitment to drug authenticity and patient education is outstanding."
+            </p>
+          </div>
+          <div class="flex items-center space-x-3 border-t border-slate-100 pt-4">
+            <div class="w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center font-heading">
+              EO
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-brandNavy">Dr. Emmanuel Osei</h4>
+              <p class="text-xs text-slate-500">Healthcare Consultant, Accra</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 9: CALL TO ACTION (CTA) SECTION -->
+  <section id="cta" class="py-16 bg-gradient-to-r from-brandNavy via-blue-900 to-brandNavy text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="bg-white/5 border border-white/10 rounded-3xl p-8 sm:p-12 backdrop-blur-md flex flex-col lg:flex-row items-center justify-between gap-8">
+        
+        <div class="space-y-4 max-w-2xl text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 bg-amber-400/20 text-amber-300 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+            <i class="fa-solid fa-bell animate-bounce"></i> Direct Pharmacist Support
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-white leading-tight">
+            Need Immediate Prescription Refills or Medical Advice?
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base">
+            Visit our Satellite Junction pharmacy location today or reach out directly to our duty pharmacists via phone or WhatsApp.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center gap-4 shrink-0 w-full sm:w-auto">
+          <a href="tel:+233556608282" class="btn-yellow w-full sm:w-auto px-8 py-4 rounded-xl text-center font-bold flex items-center justify-center gap-3">
+            <i class="fa-solid fa-phone"></i>
+            <span>Call +(233) 556608282</span>
+          </a>
+          <a href="#contact" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white w-full sm:w-auto px-8 py-4 rounded-xl text-center font-bold transition-all flex items-center justify-center gap-2">
+            <span>Send Message</span>
+            <i class="fa-solid fa-paper-plane text-xs"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 10: CONTACT SECTION WITH FORM VALIDATION -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+        <div class="inline-flex items-center gap-2 bg-blue-100 text-brandBlue px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
+          <i class="fa-solid fa-envelope-open-text text-amber-500"></i> Get In Touch
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-brandNavy">
+          Contact ASADAM PHARMACY Today
+        </h2>
+        <p class="text-slate-600 text-base mt-3">
+          Have a question about medication availability, delivery, or health consultations? Fill out the form below or visit us at Satellite Junction.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- CONTACT INFO SIDEBAR -->
+        <div class="lg:col-span-5 space-y-8 reveal-on-scroll">
+          
+          <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200/80 space-y-6">
+            <h3 class="text-2xl font-bold font-heading text-brandNavy border-b border-slate-200 pb-4">
+              Pharmacy Information
+            </h3>
+
+            <!-- LOCATION -->
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 text-xl font-bold">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-brandNavy font-heading text-base">Business Location</h4>
+                <p class="text-slate-600 text-sm mt-1">Satellite Junction - off Medie Accra highway, Greater Accra Region, Ghana</p>
+              </div>
+            </div>
+
+            <!-- PHONE -->
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 rounded-xl bg-blue-100 text-brandBlue flex items-center justify-center shrink-0 text-xl font-bold">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-brandNavy font-heading text-base">Direct Phone Line</h4>
+                <a href="tel:+233556608282" class="text-brandBlue font-semibold text-sm hover:underline mt-1 block">
+                  +(233) 556608282
+                </a>
+                <p class="text-xs text-slate-500">Call or WhatsApp anytime during open hours</p>
+              </div>
+            </div>
+
+            <!-- EMAIL -->
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 text-xl font-bold">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-brandNavy font-heading text-base">Email Address</h4>
+                <a href="mailto:info@asadampharmacy.com" class="text-brandBlue font-semibold text-sm hover:underline mt-1 block">
+                  info@asadampharmacy.com
+                </a>
+              </div>
+            </div>
+
+            <!-- HOURS -->
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center shrink-0 text-xl font-bold">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-brandNavy font-heading text-base">Operating Hours</h4>
+                <p class="text-slate-600 text-xs mt-1"><strong class="text-slate-800">Monday - Saturday:</strong> 7:00 AM - 9:30 PM</p>
+                <p class="text-slate-600 text-xs"><strong class="text-slate-800">Sunday:</strong> 12:00 PM - 8:00 PM</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- MAP MOCKUP / CARD -->
+          <div class="bg-brandNavy text-white p-6 rounded-2xl shadow-lg relative overflow-hidden">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold text-amber-400 uppercase tracking-wider"><i class="fa-solid fa-map-pin mr-1"></i> Convenient Access</span>
+              <span class="text-[10px] bg-emerald-500 text-slate-900 font-extrabold px-2 py-0.5 rounded">Open Now</span>
+            </div>
+            <h4 class="font-bold text-lg font-heading">Satellite Junction Landmark</h4>
+            <p class="text-slate-300 text-xs mt-1 mb-4">Easily accessible right off the main Medie-Accra highway with ample parking space for quick drop-ins.</p>
+            <a href="https://maps.google.com/?q=Satellite+Junction+Medie+Accra" target="_blank" class="text-xs font-bold text-amber-400 hover:underline flex items-center gap-1.5">
+              <span>Open in Google Maps</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="lg:col-span-7 reveal-on-scroll">
+          <div class="bg-slate-50 p-8 sm:p-10 rounded-2xl border border-slate-200/80 shadow-sm">
+            <h3 class="text-2xl font-bold font-heading text-brandNavy mb-2">Send Us a Message</h3>
+            <p class="text-slate-600 text-sm mb-6">Fill in your details below and our pharmacy team will get back to you promptly.</p>
+
+            <form id="asadam-contact-form" class="space-y-5" novalidate>
+              
+              <!-- NAME & EMAIL ROW -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="contact-name" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Full Name *</label>
+                  <input type="text" id="contact-name" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brandBlue focus:border-transparent text-sm transition-colors" placeholder="e.g. Ama Mensah">
+                  <p id="err-name" class="text-xs text-red-500 mt-1.5 hidden"></p>
+                </div>
+                <div>
+                  <label for="contact-email" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Email Address *</label>
+                  <input type="email" id="contact-email" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brandBlue focus:border-transparent text-sm transition-colors" placeholder="e.g. ama@example.com">
+                  <p id="err-email" class="text-xs text-red-500 mt-1.5 hidden"></p>
+                </div>
+              </div>
+
+              <!-- PHONE & COMPANY/SUBJECT ROW -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="contact-phone" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Phone Number *</label>
+                  <input type="tel" id="contact-phone" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brandBlue focus:border-transparent text-sm transition-colors" placeholder="e.g. +(233) 556608282">
+                  <p id="err-phone" class="text-xs text-red-500 mt-1.5 hidden"></p>
+                </div>
+                <div>
+                  <label for="contact-subject" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Company / Subject</label>
+                  <input type="text" id="contact-subject" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brandBlue focus:border-transparent text-sm transition-colors" placeholder="e.g. Prescription Inquiry">
+                  <p id="err-subject" class="text-xs text-red-500 mt-1.5 hidden"></p>
+                </div>
+              </div>
+
+              <!-- MESSAGE -->
+              <div>
+                <label for="contact-message" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Your Message *</label>
+                <textarea id="contact-message" rows="5" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brandBlue focus:border-transparent text-sm transition-colors" placeholder="Write your inquiry or prescription refill request here..."></textarea>
+                <p id="err-message" class="text-xs text-red-500 mt-1.5 hidden"></p>
+              </div>
+
+              <!-- SUBMIT BUTTON -->
+              <button type="submit" class="bg-emerald-600 hover:bg-emerald-500 text-white w-full py-4 rounded-xl text-center font-extrabold text-base flex items-center justify-center gap-3 transition-colors shadow-lg hover:shadow-xl">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>Send Message via WhatsApp</span>
+              </button>
+
+              <p class="text-[11px] text-slate-400 text-center">Clicking send opens WhatsApp pre-filled with your validated message.</p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SUCCESS MODAL POPUP -->
+  <div id="success-modal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-sm z-50 hidden opacity-0 pointer-events-none transition-opacity duration-300 items-center justify-center p-4">
+    <div class="bg-white rounded-3xl p-8 max-w-md w-full shadow-2xl text-center space-y-5 transform transition-all duration-300 border border-slate-100">
+      <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto text-3xl">
+        <i class="fa-brands fa-whatsapp animate-bounce"></i>
+      </div>
+      <div>
+        <h3 class="text-2xl font-bold font-heading text-brandNavy">Opening WhatsApp...</h3>
+        <p class="text-slate-600 text-sm mt-2">
+          Thank you, <strong id="modal-user-name" class="text-slate-800"></strong>! Your message has been formatted and opened in WhatsApp for instant chat with our duty pharmacist.
+        </p>
+      </div>
+      <div class="bg-slate-50 p-4 rounded-xl text-xs text-slate-500 space-y-1">
+        <p><strong>WhatsApp Support Line:</strong> +(233) 556608282</p>
+        <p><strong>Location:</strong> Satellite Junction - off Medie Accra highway</p>
+      </div>
+      <a id="modal-whatsapp-link" href="#" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white w-full py-3 rounded-xl font-extrabold text-sm flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all">
+        <i class="fa-brands fa-whatsapp text-lg"></i>
+        <span>Continue to WhatsApp Chat</span>
+      </a>
+      <button id="close-modal-btn" class="w-full py-2.5 text-xs text-slate-500 hover:text-slate-700 font-semibold underline">
+        Close Window
+      </button>
+    </div>
+  </div>
+
+  <!-- SECTION 11: FOOTER -->
+  <footer class="bg-slate-950 text-white pt-16 pb-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- BRAND SUMMARY (2 COLS) -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center space-x-3">
+            <img src="IMG-20260828-WA0003.jpg" alt="ASADAM PHARMACY" class="h-10 w-auto rounded">
+            <span class="text-2xl font-extrabold font-heading text-white tracking-tight">ASADAM<span class="text-amber-400">.</span></span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+            ASADAM PHARMACY is Satellite Junction's trusted retail pharmaceutical provider, offering genuine medications, expert counseling, health screenings, and compassionate care.
+          </p>
+          <div class="flex items-center space-x-3 pt-2">
+            <a href="#" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-amber-400 hover:text-slate-900 flex items-center justify-center transition-colors text-sm"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-amber-400 hover:text-slate-900 flex items-center justify-center transition-colors text-sm"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-amber-400 hover:text-slate-900 flex items-center justify-center transition-colors text-sm"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/233556608282" target="_blank" class="w-9 h-9 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center transition-colors text-sm"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="space-y-3">
+          <h4 class="font-bold text-white font-heading text-base">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#home" class="hover:text-amber-400 transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-amber-400 transition-colors">About Us</a></li>
+            <li><a href="#services" class="hover:text-amber-400 transition-colors">Services</a></li>
+            <li><a href="#why-us" class="hover:text-amber-400 transition-colors">Why Choose Us</a></li>
+            <li><a href="#process" class="hover:text-amber-400 transition-colors">Our Process</a></li>
+          </ul>
+        </div>
+
+        <!-- SERVICES & PROJECTS -->
+        <div class="space-y-3">
+          <h4 class="font-bold text-white font-heading text-base">Core Offerings</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#services" class="hover:text-amber-400 transition-colors">Prescription Filling</a></li>
+            <li><a href="#services" class="hover:text-amber-400 transition-colors">OTC Medicines</a></li>
+            <li><a href="#services" class="hover:text-amber-400 transition-colors">Patient Counseling</a></li>
+            <li><a href="#services" class="hover:text-amber-400 transition-colors">Health Screenings</a></li>
+            <li><a href="#projects" class="hover:text-amber-400 transition-colors">Community Projects</a></li>
+          </ul>
+        </div>
+
+        <!-- CONTACT DETAILS -->
+        <div class="space-y-3">
+          <h4 class="font-bold text-white font-heading text-base">Location & Contact</h4>
+          <div class="space-y-2 text-xs text-slate-400">
+            <p><i class="fa-solid fa-location-dot text-amber-400 mr-1.5"></i> Satellite Junction - off Medie Accra highway</p>
+            <p><i class="fa-solid fa-phone text-amber-400 mr-1.5"></i> +(233) 556608282</p>
+            <p><i class="fa-solid fa-envelope text-amber-400 mr-1.5"></i> info@asadampharmacy.com</p>
+            <p><i class="fa-solid fa-clock text-amber-400 mr-1.5"></i> Mon-Sat: 7:00am - 9:30pm</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BOTTOM FOOTER BAR -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+        <p>© 2026 ASADAM PHARMACY. All rights reserved. Promoting Healthier Lives Now.</p>
+        <div class="flex items-center space-x-6">
+          <a href="#home" class="hover:text-amber-400 transition-colors">Back to Top <i class="fa-solid fa-arrow-up text-[10px] ml-1"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
